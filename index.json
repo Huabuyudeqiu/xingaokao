@@ -1,0 +1,100 @@
+{
+  "shanghai": {
+    "province": "上海",
+    "count": 264,
+    "years": "2024-2024",
+    "json_size_kb": 16.3,
+    "gz_size_kb": 1.8
+  },
+  "neimenggu": {
+    "province": "内蒙古",
+    "count": 182,
+    "years": "2024-2024",
+    "json_size_kb": 14.4,
+    "gz_size_kb": 1.6
+  },
+  "beijing": {
+    "province": "北京",
+    "count": 3023,
+    "years": "2024-2024",
+    "json_size_kb": 240.2,
+    "gz_size_kb": 20.2
+  },
+  "anhui": {
+    "province": "安徽",
+    "count": 76,
+    "years": "2024-2024",
+    "json_size_kb": 7.5,
+    "gz_size_kb": 1.3
+  },
+  "shandong": {
+    "province": "山东",
+    "count": 52395,
+    "years": "2024-2025",
+    "json_size_kb": 4160.4,
+    "gz_size_kb": 554.8
+  },
+  "guangdong": {
+    "province": "广东",
+    "count": 202,
+    "years": "2024-2024",
+    "json_size_kb": 13.8,
+    "gz_size_kb": 1.4
+  },
+  "jiangsu": {
+    "province": "江苏",
+    "count": 4351,
+    "years": "2024-2024",
+    "json_size_kb": 357.5,
+    "gz_size_kb": 31.7
+  },
+  "hebei": {
+    "province": "河北",
+    "count": 96524,
+    "years": "2024-2025",
+    "json_size_kb": 9007.0,
+    "gz_size_kb": 829.2
+  },
+  "zhejiang": {
+    "province": "浙江",
+    "count": 46595,
+    "years": "2024-2025",
+    "json_size_kb": 3777.1,
+    "gz_size_kb": 487.4
+  },
+  "hainan": {
+    "province": "海南",
+    "count": 6,
+    "years": "2024-2024",
+    "json_size_kb": 0.4,
+    "gz_size_kb": 0.2
+  },
+  "hubei": {
+    "province": "湖北",
+    "count": 4379,
+    "years": "2024-2024",
+    "json_size_kb": 300.7,
+    "gz_size_kb": 30.2
+  },
+  "hunan": {
+    "province": "湖南",
+    "count": 1717,
+    "years": "2024-2024",
+    "json_size_kb": 196.4,
+    "gz_size_kb": 12.6
+  },
+  "chongqing": {
+    "province": "重庆",
+    "count": 29548,
+    "years": "2024-2024",
+    "json_size_kb": 2321.2,
+    "gz_size_kb": 255.3
+  },
+  "heilongjiang": {
+    "province": "黑龙江",
+    "count": 9504,
+    "years": "2024-2025",
+    "json_size_kb": 1037.3,
+    "gz_size_kb": 99.2
+  }
+}
